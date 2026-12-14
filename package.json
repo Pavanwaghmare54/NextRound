@@ -1,0 +1,10 @@
+{
+  "name": "nextround",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix apps/web",
+    "build": "npm run build --prefix apps/web",
+    "token-server": "npm run dev --prefix apps/token-server",
+    "agent": "npm run dev:agent --prefix apps/token-server"
+  }
+}
