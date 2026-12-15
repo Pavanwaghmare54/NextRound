@@ -52,8 +52,9 @@ lk agent create
 The agent deployment receives `LIVEKIT_URL`, `LIVEKIT_API_KEY`, and
 `LIVEKIT_API_SECRET` from LiveKit Cloud. Add `GOOGLE_API_KEY` to the agent's
 LiveKit Cloud secrets; do not commit it or put it in GitHub Actions variables.
-The deployment uses the root Dockerfile and includes
-`agent/question_bank.json`.
+Michael generates fresh spoken questions and one editor-based coding exercise
+at runtime; the exercise language is randomly selected from Apex, SOQL, LWC,
+and JavaScript.
 
 After the Render service is deployed, set the GitHub Actions repository
 **variable** `VITE_TOKEN_URL` to its full token endpoint, for example

@@ -10,7 +10,6 @@ COPY apps/token-server/package.json apps/token-server/package-lock.json ./apps/t
 RUN npm ci --prefix apps/token-server
 
 COPY apps/token-server ./apps/token-server
-COPY agent/question_bank.json ./agent/question_bank.json
 
 WORKDIR /app/apps/token-server
 ENV NODE_ENV=production
