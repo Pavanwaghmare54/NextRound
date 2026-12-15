@@ -6,5 +6,8 @@
     "build": "npm run build --prefix apps/web",
     "token-server": "npm run dev --prefix apps/token-server",
     "agent": "npm run dev:agent --prefix apps/token-server"
+  },
+  "dependencies": {
+    "@livekit/agents": "^1.12.0"
   }
 }
